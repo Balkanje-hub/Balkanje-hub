@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://www.pinterest.com/pin/1043427807541883358/">
-    <img src="1c244f5db01e5704.jpg" alt="Silverman banner" width="100%" />
+    <img src="silverman-banner.gif" alt="Animated Silverman banner" width="100%" />
   </a>
 </div>
 
