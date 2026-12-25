@@ -47,3 +47,6 @@ Hi, I'm Balkanje! This is where I explore programming, share my progress and bui
 ✨ Thanks for visiting my profile! ✨
 
 </div>
+
+
+Profile inspiration: [@pxnami](https://github.com/pxnami)
