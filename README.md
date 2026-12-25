@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="silverman-banner.gif" alt="Animated Silverman banner" width="100%" />
+    <img src="new-profile-banner.gif" alt="Animated profile banner" width="100%" />
 </div>
 
 <div align="center">
